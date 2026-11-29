@@ -47,6 +47,8 @@ Verified service activation
 Confirmed project-level API availability
 
 Dialogflow API
+<img width="234" height="278" alt="2" src="https://github.com/user-attachments/assets/f9413596-0d87-47b5-be15-ac9ec533aa28" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Compute Engine Administration
 I deployed and managed virtual machines using both the Google Cloud Console and Cloud Shell.
@@ -58,7 +60,11 @@ Generated SSH credentials
 Connected to Linux VMs through SSH
 
 Compute Engine Dashboard
+<img width="524" height="305" alt="3" src="https://github.com/user-attachments/assets/88e3314a-9cbc-4118-831c-a78e87a5e531" />
+
 VM Creation
+<img width="526" height="113" alt="13" src="https://github.com/user-attachments/assets/a0bc5169-961e-4450-a267-0acc3d9c291c" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Linux Web Server Deployment
 I configured Linux-based virtual machines and deployed web services using NGINX and Apache.
@@ -73,6 +79,8 @@ Tested application responses using external IP addresses
 Successful deployment was confirmed through browser access and command-line requests to hosted services.
 
 NGINX Deployment
+<img width="458" height="342" alt="17" src="https://github.com/user-attachments/assets/6088cd99-45af-4bdb-b970-8f0193ccdc74" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Windows Server Administration
 I deployed and validated a Windows Server virtual machine within Google Compute Engine.
@@ -82,7 +90,9 @@ Created a Windows Server VM
 Reviewed initialization logs
 Prepared the instance for RDP access
 Connected to the desktop environment remotely
-Windows Server Administration
+
+<img width="525" height="305" alt="10" src="https://github.com/user-attachments/assets/f74df1b7-70c2-4b20-981b-0e1f8afeb632" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Cloud Shell and Environment Configuration
 I used Cloud Shell and Google Cloud CLI tools to manage project settings and infrastructure resources.
@@ -92,7 +102,10 @@ Configured default regions and zones
 Retrieved project metadata
 Managed environment variables
 Verified project configuration values
+
 Cloud Shell Configuration
+<img width="521" height="260" alt="11" src="https://github.com/user-attachments/assets/2e68aa7f-be05-490f-aa97-be7e019e22cf" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Kubernetes and Container Orchestration
 I deployed containerized workloads using Google Kubernetes Engine (GKE).
@@ -103,9 +116,14 @@ Retrieved cluster credentials
 Managed resources using kubectl
 Deployed sample application workloads
 Exposed services through Kubernetes networking
+
 GKE Cluster
+<img width="321" height="257" alt="20" src="https://github.com/user-attachments/assets/9af2c75f-ebc3-4393-b8df-fdc90c225707" />
 
 Kubernetes Deployment
+<img width="263" height="303" alt="22" src="https://github.com/user-attachments/assets/f104d3b3-57fc-40f7-afe9-ed2f2773a834" />
+
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Network Load Balancing and High Availability
 I configured Google Cloud networking resources to distribute traffic across multiple backend servers.
@@ -120,6 +138,8 @@ Validation
 Backend servers responded successfully through the configured load balancing infrastructure.
 
 Load Balancer Configuration
+<img width="251" height="208" alt="32" src="https://github.com/user-attachments/assets/fa6665d7-b13b-4323-9165-9000f16347f1" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Infrastructure Automation
 I automated infrastructure deployment using startup scripts, instance templates, and managed resources.
@@ -129,11 +149,16 @@ Automated web server installation
 Created standardized VM templates
 Deployed repeatable infrastructure configurations
 Used startup scripts for server initialization
+
 Instance Template
+<img width="184" height="217" alt="33" src="https://github.com/user-attachments/assets/d529f8a3-530d-4150-a50c-39724a132227" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Managed Instanceinfrastructure readiness
-screenshots/managed-instance-group.png
-screenshots/health-check.png
+<img width="220" height="246" alt="34" src="https://github.com/user-attachments/assets/fc56d7ba-ae91-4c75-a929-1b76deb686ee" />
+
+screenshots<img width="259" height="289" alt="35" src="https://github.com/user-attachments/assets/343a4210-3a4c-4595-82da-efe64a2bd8af" />
+
 ___________________________________________________________________________________________________________________________________________________________________________
 # Skills Demonstrated
 Google Cloud Administration
