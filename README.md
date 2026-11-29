@@ -1,51 +1,158 @@
-# cloud-labs
-hands-on labs with AWS, Azure and Google cloud
-It covers AWS IAM, Google Cloud VM/Web Server labs, and Azure generalized VM creation & deployment
+#Google Cloud Administration & Infrastructure Labs
 
-☁️ Cloud Labs Portfolio
-Hands‑on cloud security and infrastructure labs completed across AWS, Google Cloud Platform (GCP), and Microsoft Azure.
-These labs demonstrate practical experience with identity management, virtual machines, web servers, image creation, and secure deployment workflows.
+#Overview
+This repository showcases hands-on Google Cloud Platform (GCP) labs focused on cloud administration, infrastructure deployment, networking, security, 
+container orchestration, and system management.
 
-🌩️ AWS Lab — IAM Users, Groups & Policies
-This lab focuses on building a secure Identity and Access Management (IAM) structure in AWS.
-What I Did
-- Created IAM users, groups, and roles
-- Assigned least‑privilege permissions using AWS managed and custom policies
-- Configured MFA for user accounts
-- Tested access by logging in as different IAM users
-- Explored how IAM integrates with EC2, S3, and other AWS services
-Skills Demonstrated
-- Identity & Access Management
-- Principle of Least Privilege
-- Policy creation and permission boundaries
-- Multi‑Factor Authentication setup
+Through a series of practical exercises, I configured cloud resources, managed access controls, deployed Linux and Windows virtual machines, hosted web applications, 
+implemented load balancing solutions, and worked with Kubernetes clusters using Google Cloud tools and services.
+___________________________________________________________________________________________________________________________________________________________________________
+#Technologies Used
+Google Cloud Platform (GCP)
+Google Compute Engine
+Google Cloud IAM
+Google Cloud Shell
+Google Cloud CLI (gcloud)
+Google Kubernetes Engine (GKE)
+Kubernetes (kubectl)
+Dialogflow API
+Linux (Debian)
+Microsoft Windows Server
+NGINX
+Apache HTTP Server
+SSH
+Remote Desktop Protocol (RDP)
+Cloud Logging
+Load Balancers
+Managed Instance Groups
+___________________________________________________________________________________________________________________________________________________________________________
+#Identity and Access Management (IAM)
+I configured project permissions using Google Cloud IAM and validated role assignments within a cloud project.
 
-🌐 Google Cloud Labs — VM Instances & Web Server Deployment
-A series of GCP labs focused on creating and managing virtual machines, networking, and simple web server deployments.
-What I Did
-- Created Compute Engine VM instances (Linux & Windows)
-- Configured firewall rules to allow HTTP/HTTPS traffic
-- Installed and hosted a basic web server (Apache or Nginx)
-- Managed VM snapshots, machine types, and disk settings
-- Explored load balancing and external IP configuration
-Skills Demonstrated
-- Compute Engine VM provisioning
-- Firewall & networking configuration
-- Basic web server setup
-- Instance management & snapshots
+#Activities
+Assigned Viewer permissions to project users
+Reviewed IAM policies
+Validated role-based access controls (RBAC)
 
-🔷 Azure Lab — Creating & Deploying a Generalized VM Image
-This lab involved creating a custom virtual machine image, generalizing it, and deploying a new VM from that image.
-What I Did
-- Created a Windows or Linux VM in Azure
-- Installed required tools, updates, and configurations
-- Ran Sysprep (Windows) or generalized the VM (Linux) to prepare it as an image
-- Captured the VM as a generalized image
-- Deployed a new VM using the custom image
-- Validated that the new VM booted correctly and inherited the base configuration
-Skills Demonstrated
-- Azure VM provisioning
-- Image creation & generalization
-- Understanding of Sysprep / VM preparation
-- Deploying VMs from custom images
-- Resource Group & Storage management
+IAM Configuration
+
+___________________________________________________________________________________________________________________________________________________________________________
+#API Configuration
+I enabled and verified cloud services through the Google Cloud Console, including Dialogflow API integration.
+
+#Activities
+Located and enabled Google Cloud APIs
+Verified service activation
+Confirmed project-level API availability
+
+Dialogflow API
+___________________________________________________________________________________________________________________________________________________________________________
+#Compute Engine Administration
+I deployed and managed virtual machines using both the Google Cloud Console and Cloud Shell.
+
+#Activities
+Created Compute Engine instances
+Configured project regions and zones
+Generated SSH credentials
+Connected to Linux VMs through SSH
+
+Compute Engine Dashboard
+VM Creation
+___________________________________________________________________________________________________________________________________________________________________________
+#Linux Web Server Deployment
+I configured Linux-based virtual machines and deployed web services using NGINX and Apache.
+
+Activities
+Installed and configured NGINX
+Validated web server availability
+Configured HTTP access
+Tested application responses using external IP addresses
+
+Validation
+Successful deployment was confirmed through browser access and command-line requests to hosted services.
+
+NGINX Deployment
+___________________________________________________________________________________________________________________________________________________________________________
+#Windows Server Administration
+I deployed and validated a Windows Server virtual machine within Google Compute Engine.
+
+Activities
+Created a Windows Server VM
+Reviewed initialization logs
+Prepared the instance for RDP access
+Connected to the desktop environment remotely
+Windows Server Administration
+___________________________________________________________________________________________________________________________________________________________________________
+#Cloud Shell and Environment Configuration
+I used Cloud Shell and Google Cloud CLI tools to manage project settings and infrastructure resources.
+
+Activities
+Configured default regions and zones
+Retrieved project metadata
+Managed environment variables
+Verified project configuration values
+Cloud Shell Configuration
+___________________________________________________________________________________________________________________________________________________________________________
+#Kubernetes and Container Orchestration
+I deployed containerized workloads using Google Kubernetes Engine (GKE).
+
+Activities
+Created Kubernetes clusters
+Retrieved cluster credentials
+Managed resources using kubectl
+Deployed sample application workloads
+Exposed services through Kubernetes networking
+GKE Cluster
+
+Kubernetes Deployment
+___________________________________________________________________________________________________________________________________________________________________________
+#Network Load Balancing and High Availability
+I configured Google Cloud networking resources to distribute traffic across multiple backend servers.
+
+Activities
+Created firewall rules
+Configured health checks
+Built target pools
+Created forwarding rules
+Tested traffic distribution across multiple web servers
+Validation
+Backend servers responded successfully through the configured load balancing infrastructure.
+
+Load Balancer Configuration
+___________________________________________________________________________________________________________________________________________________________________________
+#Infrastructure Automation
+I automated infrastructure deployment using startup scripts, instance templates, and managed resources.
+
+Activities
+Automated web server installation
+Created standardized VM templates
+Deployed repeatable infrastructure configurations
+Used startup scripts for server initialization
+Instance Template
+___________________________________________________________________________________________________________________________________________________________________________
+#Managed Instanceinfrastructure readiness
+screenshots/managed-instance-group.png
+screenshots/health-check.png
+___________________________________________________________________________________________________________________________________________________________________________
+#Skills Demonstrated
+Google Cloud Administration
+Infrastructure Deployment
+Identity and Access Management (IAM)
+Virtual Machine Administration
+Linux System Administration
+Windows Server Administration
+Kubernetes Administration
+Google Kubernetes Engine (GKE)
+Cloud Networking
+Firewall Configuration
+Load Balancing
+Cloud Security Fundamentals
+SSH and RDP Connectivity
+Infrastructure Automation
+Instance Templates
+Managed Instance Groups
+Web Server Deployment
+NGINX Administration
+Apache Administration
+Cloud Logging and Monitoring
+Troubleshooting and Validation
