@@ -9,23 +9,23 @@ implemented load balancing solutions, and worked with Kubernetes clusters using 
 ___________________________________________________________________________________________________________________________________________________________________________
 # Technologies Used
 
-Google Cloud Platform (GCP)
-Google Compute Engine
-Google Cloud IAM
-Google Cloud Shell
-Google Cloud CLI (gcloud)
-Google Kubernetes Engine (GKE)
-Kubernetes (kubectl)
-Dialogflow API
-Linux (Debian)
-Microsoft Windows Server
-NGINX
-Apache HTTP Server
-SSH
-Remote Desktop Protocol (RDP)
-Cloud Logging
-Load Balancers
-Managed Instance Groups
+Google Cloud Platform (GCP)•
+Google Compute Engine•
+Google Cloud IAM•
+Google Cloud Shell•
+Google Cloud CLI (gcloud)•
+Google Kubernetes Engine (GKE)•
+Kubernetes (kubectl)•
+Dialogflow API•
+Linux (Debian)•
+Microsoft Windows Server•
+NGINX•
+Apache HTTP Server•
+SSH•
+Remote Desktop Protocol (RDP)•
+Cloud Logging•
+Load Balancers•
+Managed Instance Groups•
 ___________________________________________________________________________________________________________________________________________________________________________
 # Identity and Access Management (IAM)
 I configured project permissions using Google Cloud IAM and validated role assignments within a cloud project.
